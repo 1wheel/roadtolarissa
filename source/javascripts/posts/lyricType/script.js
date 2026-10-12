@@ -22,6 +22,9 @@ function onYouTubeIframeAPIReady(){
   playSong(songs[2])
 }
 
+// the YouTube API can finish loading before this file runs
+if (window.YT && YT.loaded) onYouTubeIframeAPIReady()
+
 
 
 function playSong(song){
