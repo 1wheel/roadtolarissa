@@ -6,7 +6,6 @@ permalink: /static-rss
 draft: false
 ---
 
-<link rel='manifest' href='https://roadtolarissa.com/slinks/static-rss/manifest-static-rss.json'>
 <link rel='stylesheet' href='https://roadtolarissa.com/slinks/static-rss/style.css'>
 <meta name='theme-color' content='#111' />
 
