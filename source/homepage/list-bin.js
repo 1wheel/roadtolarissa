@@ -76,7 +76,6 @@ var templateHTML = `<!DOCTYPE html>
   </div>
 
   <div id='boring' class='skip-link'>boringHTML</div>
-  <a href='https://log.roadtolarissa.com/' aria-hidden='true' tabindex='-1' style='position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0'>diary</a>
 </body>
 </main>
 </html>`
@@ -86,6 +85,8 @@ var templateHTML = `<!DOCTYPE html>
 // d3.csv('https://docs.google.com/spreadsheets/d/e/2PACX-1vTGqTVxJ_yfhMaRRRQ1BjvmbCEFrw57kAC5d6iK9gdEiaL_MKEAi1r6eMQ_9QRN6xpDdO-MAbbFKqqQ/pub?output=csv', (err, res) => {
 d3.csv('https://www.googleapis.com/drive/v3/files/1xUvK5PGo8XPqARJIvXRnn71lJSL8CwjvjUWB9Jcy0Ho/export?mimeType=text/csv&key=AIzaSyAT-ALGW_bcmcvNs1dPgcV7fF6tR1vKY44', (err, res) => {
   var projects = res
+  // the log isn't in the sheet; thumb is archive-roadtolarissa/homepage-list/thumb-img/log.jpg
+  if (!projects.find(d => d.slug == 'log')) projects.push({slug: 'log', date: '2026-10', url: 'https://log.roadtolarissa.com/'})
 
   projects.forEach(d => {
     d.year = d.date.split('-')[0]
