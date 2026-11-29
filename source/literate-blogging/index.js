@@ -26,6 +26,8 @@ readdirAbs(`${source}/_templates`).forEach(path => {
 function readdirAbs(dir){ return fs.readdirSync(dir).map(d => dir + '/' + d) }
 
 var posts = readdirAbs(`${source}/_posts`).map(parsePost)
+// not served as is: the log (~/Desktop/diary server/render.js) merges these items with its
+// public posts, and nginx serves that file at /rss.xml
 fs.writeFileSync(public + '/rss.xml',  templates['rss.xml'](posts))
 fs.writeFileSync(public + '/sitemap.xml', templates['sitemap.xml'](posts))
 
