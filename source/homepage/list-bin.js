@@ -88,6 +88,7 @@ d3.csv('https://www.googleapis.com/drive/v3/files/1xUvK5PGo8XPqARJIvXRnn71lJSL8C
   // rows not in the sheet; thumbs are in archive-roadtolarissa/homepage-list/thumb-img/<slug>.jpg
   ;[
     {slug: 'log', date: '2026-10', url: 'https://log.roadtolarissa.com/'},
+    {slug: 'cyber-incident-assessment', date: '2026-09', url: 'https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents'},
     {slug: 'global-workspace', date: '2026-07', url: 'https://transformer-circuits.pub/2026/workspace/index.html'},
     {slug: 'natural-language-autoencoders', date: '2026-05', url: 'https://transformer-circuits.pub/2026/nla/index.html'},
     {slug: 'emotion-concepts', date: '2026-04', url: 'https://transformer-circuits.pub/2026/emotions/index.html'},
