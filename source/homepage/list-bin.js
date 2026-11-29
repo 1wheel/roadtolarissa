@@ -85,8 +85,15 @@ var templateHTML = `<!DOCTYPE html>
 // d3.csv('https://docs.google.com/spreadsheets/d/e/2PACX-1vTGqTVxJ_yfhMaRRRQ1BjvmbCEFrw57kAC5d6iK9gdEiaL_MKEAi1r6eMQ_9QRN6xpDdO-MAbbFKqqQ/pub?output=csv', (err, res) => {
 d3.csv('https://www.googleapis.com/drive/v3/files/1xUvK5PGo8XPqARJIvXRnn71lJSL8CwjvjUWB9Jcy0Ho/export?mimeType=text/csv&key=AIzaSyAT-ALGW_bcmcvNs1dPgcV7fF6tR1vKY44', (err, res) => {
   var projects = res
-  // the log isn't in the sheet; thumb is archive-roadtolarissa/homepage-list/thumb-img/log.jpg
-  if (!projects.find(d => d.slug == 'log')) projects.push({slug: 'log', date: '2026-10', url: 'https://log.roadtolarissa.com/'})
+  // rows not in the sheet; thumbs are in archive-roadtolarissa/homepage-list/thumb-img/<slug>.jpg
+  ;[
+    {slug: 'log', date: '2026-10', url: 'https://log.roadtolarissa.com/'},
+    {slug: 'global-workspace', date: '2026-07', url: 'https://transformer-circuits.pub/2026/workspace/index.html'},
+    {slug: 'natural-language-autoencoders', date: '2026-05', url: 'https://transformer-circuits.pub/2026/nla/index.html'},
+    {slug: 'emotion-concepts', date: '2026-04', url: 'https://transformer-circuits.pub/2026/emotions/index.html'},
+    {slug: 'counting-manifolds', date: '2025-10', url: 'https://transformer-circuits.pub/2025/linebreaks/index.html'},
+    {slug: 'attention-qk', date: '2025-07', url: 'https://transformer-circuits.pub/2025/attention-qk/index.html'},
+  ].forEach(e => { if (!projects.find(d => d.slug == e.slug)) projects.push(e) })
 
   projects.forEach(d => {
     d.year = d.date.split('-')[0]
