@@ -5,7 +5,8 @@
     "highlight.js": "^11.10.0",
     "hot-server": "^0.0.27",
     "lit-node": "^0.0.1",
-    "marked": "^4.3.0"
+    "marked": "^4.3.0",
+    "scrape-stl": "^1.0.3"
   },
   "scripts": {
     "start": "mkdir -p public && yarn lit-node source/_posts/2018-05-24-literate-blogging.md --watch & cd public/ && hot-server",
