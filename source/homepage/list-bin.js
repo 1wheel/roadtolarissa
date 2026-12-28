@@ -31,6 +31,7 @@ private-and-fair
 grokking
 scaling-monosemanticity
 circuit-tracing
+birthday-neurons
 `.split('\n')
 
 
@@ -87,6 +88,7 @@ d3.csv('https://www.googleapis.com/drive/v3/files/1xUvK5PGo8XPqARJIvXRnn71lJSL8C
   var projects = res
   // rows not in the sheet; thumbs are in archive-roadtolarissa/homepage-list/thumb-img/<slug>.jpg
   ;[
+    {slug: 'birthday-neurons', date: '2026-12', url: 'https://transformer-circuits.pub/2026/birthyears/index.html'},
     {slug: 'log', date: '2026-10', url: 'https://log.roadtolarissa.com/'},
     {slug: 'cyber-incident-assessment', date: '2026-09', url: 'https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents'},
     {slug: 'global-workspace', date: '2026-07', url: 'https://transformer-circuits.pub/2026/workspace/index.html'},
