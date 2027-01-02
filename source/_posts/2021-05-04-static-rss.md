@@ -6,6 +6,19 @@ permalink: /static-rss
 draft: false
 ---
 
+<script>
+// e-ink before the first paint, the same rule and saved key as script.js (which still checks after)
+!function(){
+var s = null, c = navigator.userAgent.match(/Android.*Chrome\/(\d+)/)
+try {
+  var q = location.search.match(/[?&]eink=([01])/)
+  if (q) localStorage.setItem('eink', q[1])
+  s = localStorage.getItem('eink')
+} catch (e){}
+if (s == '1' || (s != '0' && c && +c[1] < 125)) document.documentElement.classList.add('eink')
+}()
+</script>
+
 <link rel='stylesheet' href='https://roadtolarissa.com/slinks/static-rss/style.css'>
 <meta name='theme-color' content='#111' />
 
